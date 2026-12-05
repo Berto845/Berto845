@@ -9,7 +9,7 @@ Me gusta construir aplicaciones web completas, del backend al frontend, y me int
 
 ### 🛠️ Tecnologías
 
-**Lenguajes:** Java · Python · TypeScript · SQL · HTML/CSS
+**Lenguajes:** Java · Python · TypeScript · SQL · HTML/CSS  
 **Frameworks:** Spring Boot · Angular  
 **Bases de datos:** SQL Server · MySQL · MongoDB  
 **Herramientas:** Git/GitHub · Maven · Postman/Bruno  
