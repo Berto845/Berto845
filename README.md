@@ -11,8 +11,9 @@ Me gusta construir aplicaciones web completas, del backend al frontend, y me int
 
 **Lenguajes:** Java · Python · TypeScript · SQL · HTML/CSS  
 **Frameworks:** Spring Boot · Angular  
-**Bases de datos:** SQL Server · MySQL · MongoDB  
-**Herramientas:** Git/GitHub · Maven · Postman/Bruno  
+**Bases de datos:** SQL Server · Oracle · MySQL · MongoDB  
+**Herramientas:** Git/GitHub · GitHub Actions/Azure
+Pipelines (CI/CD) · Maven · Postman/Bruno  
 **Metodologías:** Scrum
 
 ### 🚀 Proyectos destacados
